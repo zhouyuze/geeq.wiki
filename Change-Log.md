@@ -4,7 +4,7 @@
 
 **Detail**:
 
-Writing a R function warping the C interface. In the R function, currently do the following things:
+Writing a R function warping the C interface. In the R function, currently do the following things ([relevant file](https://github.com/zhouyuze/geeq/blob/41fedca06c7a3350fed39d3021bc4b3b4768c947/R/gee.R)):
 
 1. Extract covariate, response and cluster size from data from.
 2. Check the parameters about equation structure, including family functions and working correlation.
