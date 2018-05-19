@@ -1,3 +1,27 @@
+## Commit ID fb42115
+
+**Message**: put all things into GEE_Para class
+
+**Detail**:
+
+[relevant file](https://github.com/zhouyuze/geeq/blob/fb421158206bbd43f1b74df5cc4b99c26b78d411/src/include/gee.h)
+
+Create three class: 
+
+* GEE_Control: contains parameters to control the iterator process
+* Penalty_Options: parameters about penalty
+* GEE_Para: everything about the iterator process
+
+GEE_Para's member variables can be divided into two part:
+
+* The model itself: data, family object etc.
+* Some intermediate result.
+
+GEE_Para's member functions can also be divided into tow part:
+
+* Update function in each iteration.
+* Functions to access the result.
+
 ## Commit ID 41fedca
 
 **Message**: Wrap C interface, do simple parameter check
