@@ -1,3 +1,17 @@
+## Commit ID 81ca445
+
+**Message**: add gaussian pseudolikelihood and geodesic distance criteria
+
+**Detail**:
+
+* add sandwich variance for beta
+* add gaussian pseudolikelihood criteria
+* add geodesic distance criteria
+
+Reference:
+[sandwich](http://www.jstor.org/stable/2336267)
+[criteria](https://onlinelibrary.wiley.com/doi/full/10.1002/sim.4300)
+
 ## Commit ID 199b12b
 
 **Message**: put all things into GEE_Para class
