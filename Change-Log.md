@@ -1,4 +1,43 @@
+## Commit ID 7ea44bc 
+
+**May 30, 2018**
+
+**Message**: Write family functions in C++
+
+**Detail**:
+
+We used family functions from R previously. For extension convenience, these functions are implement in C++ again and the user only need to pass a string which indicates the family type and link type.
+
+[relevant file](https://github.com/zhouyuze/geeq/blob/7ea44bc93c3607ebbd136d9371933311318872e0/src/utils.cpp)
+
+## Commit ID b9a7ea6
+
+**May 27, 2018**
+
+**Message**: split model and method
+
+**Detail**:
+
+GEE and QIF are different estimation method for the same model, so we extract the [model class](https://github.com/zhouyuze/geeq/blob/b9a7ea65cc17c6fe81d73485ef3386e42a5a5483/src/include/model.h). [GEE](https://github.com/zhouyuze/geeq/tree/b9a7ea65cc17c6fe81d73485ef3386e42a5a5483/src/include/gee.h) and [QIF](https://github.com/zhouyuze/geeq/tree/b9a7ea65cc17c6fe81d73485ef3386e42a5a5483/src/include/QIF.h) are derivative classes which contain key components (like hessian matrix, Q and etc) and functions for solving the model.
+
+## Commit ID b1c8d73
+
+**Message**: implements basic qif
+
+**May 27, 2018**
+
+**Detail**:
+
+Using quadratic influence function to solve generalised estimating equations
+
+[relevant file](https://github.com/zhouyuze/geeq/blob/b1c8d73963dcc2897793991b5c3571d3b7e56a1c/src/include/QIF_Para.h)
+
+Reference:
+[Improving generalised estimating equations using quadratic inference functions](http://www.jstor.org/stable/2673612)
+
 ## Commit ID 81ca445
+
+**May 19, 2018**
 
 **Message**: add gaussian pseudolikelihood and geodesic distance criteria
 
@@ -13,6 +52,8 @@ Reference:
 [criteria](https://onlinelibrary.wiley.com/doi/full/10.1002/sim.4300)
 
 ## Commit ID 199b12b
+
+**May 19, 2018**
 
 **Message**: put all things into GEE_Para class
 
@@ -38,6 +79,8 @@ GEE_Para's member functions can also be divided into tow part:
 
 ## Commit ID 41fedca
 
+**May 15, 2018**
+
 **Message**: Wrap C interface, do simple parameter check
 
 **Detail**:
@@ -49,6 +92,8 @@ Writing a R function warping the C interface. In the R function, currently do th
 3. Initialize model parameters: beta, alpha and phi.
 
 ## Commit ID 318d3e6
+
+**May 15, 2018**
 
 **Message**: make code more efficient and use less memory
 
