@@ -14,16 +14,16 @@
 
 [Working covariance model selection for generalized estimating equations](https://onlinelibrary.wiley.com/doi/pdf/10.1002/sim.4300)
 
-**Penalized Generalized Estimating Equations:**
-
-[Penalized Generalized Estimating Equations for High‐Dimensional Longitudinal Data Analysis](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1541-0420.2011.01678.x)
-
 **Quadratic Inference Functions**
 
 [Improving Generalised Estimating Equations Using Quadratic Inference Functions](http://www.jstor.org/stable/2673612)
 
 [Assessing Robustness of Generalised Estimating Equations and Quadratic Inference
 Functions](http://www.jstor.org/stable/20441112?seq=1&cid=pdf-reference#references_tab_contents)
+
+**Penalized Generalized Estimating Equations:**
+
+[Penalized Generalized Estimating Equations for High‐Dimensional Longitudinal Data Analysis](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1541-0420.2011.01678.x)
 
 ## Code
 
