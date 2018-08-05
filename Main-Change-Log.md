@@ -1,3 +1,11 @@
+## Commit ID 5e6f36f, aa14e37
+
+**Jun 28, 2018**
+
+**Detail**: 
+
+Add print function for the result.
+
 ## Commit ID b378968
 
 **Jun 19, 2018**
