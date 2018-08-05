@@ -1,3 +1,36 @@
+## Commit ID b378968
+
+**Jun 19, 2018**
+
+**Message**: Use a common, maximum correlation matrix for all clusters
+
+**Detail**:
+
+For saving space consideration, we use one correlation matrix for all clusters since they shares the same correlation, the size of which is the number of observations in the maximum clusters.
+
+## Commit ID 5696c79
+
+**Jun 19, 2018**
+
+**Message**: add QIC
+
+**Detail**:
+
+QIC is a criteria for select correlation structure and variable.
+
+Reference:
+[QIC](http://links.jstor.org/sici?sici=0006-341X%28200103%2957%3A1%3C120%3AAICIGE%3E2.0.CO%3B2-Q)
+
+## Commit ID f8520cd
+
+**Jun 12, 2018**
+
+**Message**: support m-dependent, unstructured correlation type
+
+**Detail**:
+
+Our GEE method now supports m-dependent and unstructured correlation type. For m-dependent, users must specify Mv argument, the number of alpha. For unstructured, the number of alpha is (n^2-n)/2, where n is the cluster size of maximum clusters.
+
 ## Commit ID 7ea44bc 
 
 **May 30, 2018**
